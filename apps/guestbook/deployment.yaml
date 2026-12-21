@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: web
-          image: nginx:1.26
+          image: nginx:does-not-exist
           ports:
             - containerPort: 80
